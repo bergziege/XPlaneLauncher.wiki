@@ -26,3 +26,4 @@
 - summarized metadata like distance/duration will be displayed directly on plane
 - Manual entry of start/end via map
 - automatic generation via tacview import
+
