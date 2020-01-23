@@ -10,11 +10,12 @@
 ## Data
 
 - separate folder per plane/livery
-- Metadata stored as json per entry (flight time, note, overall duration, distance, start time, ...)
+- Metadata stored as json per entry (flight time, note, overall duration, distance, start time, manual/imported entry ...)
 - flightpath stored as geojson (at least start/end) per entry as list of points
   - Additional data as properties of points (airspeed, altitude, ...)
 - entries sorted by time descending
 - filename within plane folder is timestamp
+- tacview import file stored side-by-side to logbook file (needed for reimport if more fields beeing added)
 
 ## UI
 
