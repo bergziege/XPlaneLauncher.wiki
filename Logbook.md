@@ -25,5 +25,6 @@
 - selected entry gets diplayed on map
 - summarized metadata like distance/duration will be displayed directly on plane
 - Manual entry of start/end via map
+- Distance gets calculates from start/end but can be overriden by user input
 - automatic generation via tacview import
 
